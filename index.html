@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vídeos com IA do Zero</title>
+<style>
+:root{color-scheme:dark;--bg:#000;--card:#0e0e0e;--line:#262626;--fg:#fff;--mut:#a3a3a3;--g:#2ecc71;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.55;padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}
+.w{max-width:560px;margin:0 auto;padding:0 20px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h1{font-size:clamp(32px,9vw,46px);line-height:1.08;margin:18px 0 14px;letter-spacing:-.02em}
+h1 i,h2 i{font-family:"Instrument Serif",Georgia,"Times New Roman",serif;font-weight:400}
+h2{font-size:clamp(26px,7vw,34px);line-height:1.12;margin:0 0 18px;letter-spacing:-.01em}
+p{color:var(--mut);margin:0 0 14px;font-size:17px}
+.hero{padding:34px 0 40px;text-align:center;border:0;background:radial-gradient(ellipse 70% 40% at 50% 8%,rgba(255,255,255,.1),transparent)}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--g);border:1px solid var(--g);border-radius:99px;padding:5px 14px}
+.fig{width:64px;margin:6px auto 0;filter:drop-shadow(0 0 14px rgba(255,255,255,.5))}
+.fig b{display:block;width:30px;height:30px;border-radius:50%;background:#fff;margin:0 auto 4px}
+.fig u{display:block;width:44px;height:78px;border-radius:22px;background:#fff;margin:0 auto}
+.btn{display:block;width:100%;text-align:center;text-decoration:none;background:#fff;color:#000;font-weight:800;font-size:19px;padding:17px 20px;border-radius:99px;border:0;cursor:pointer;font-family:inherit}
+.btn:active{transform:scale(.98)}
+.note{font-size:14px;color:var(--mut);text-align:center;margin-top:10px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.list li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 52px;position:relative;font-size:17px}
+.list li:before{content:"";position:absolute;left:18px;top:23px;width:10px;height:10px;border-radius:50%;background:var(--g)}
+.list li b{display:block;color:var(--fg);margin-bottom:2px}
+.list li span{color:var(--mut);font-size:15px}
+.mod{counter-reset:m}
+.mod li{counter-increment:m}
+.mod li:before{content:counter(m);background:none;width:auto;height:auto;border-radius:0;left:20px;top:15px;font-weight:800;color:var(--g);font-size:20px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px 22px;text-align:center}
+.price .v{font-size:64px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.price .v small{font-size:26px;vertical-align:top;margin-right:4px;color:var(--mut)}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;font-size:17px}
+details p{margin:10px 0 0;font-size:16px}
+.foot{font-size:13px;color:#737373;text-align:center;padding:30px 0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));z-index:9}
+.bar .btn{max-width:520px;margin:0 auto;padding:14px 20px}
+#toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#fff;color:#000;font-weight:700;padding:12px 18px;border-radius:12px;font-size:15px;max-width:90%;text-align:center;display:none;z-index:10}
+</style>
+</head>
+<body>
+<main>
+<section class="hero"><div class="w">
+<span class="tag">CURSO ONLINE</span>
+<div class="fig"><b></b><u></u></div>
+<h1>Aprenda a criar <i>vídeos animados</i> com IA, do zero</h1>
+<p>Um método simples para produzir vídeos no estilo minimalista que prendem a atenção. Sem aparecer e sem saber desenhar.</p>
+<a class="btn buy" href="#">Quero aprender por R$ 9</a>
+<div class="note">Pagamento único · Pix ou cartão · Garantia de 7 dias</div>
+</div></section>
+
+<section><div class="w">
+<h2>Para quem é este <i>curso</i></h2>
+<ul class="list">
+<li><b>Quem quer criar conteúdo sem aparecer</b><span>Você faz tudo com IA e edição simples.</span></li>
+<li><b>Quem já tem (ou quer ter) um perfil</b><span>Para qualquer tema: finanças, humor, curiosidades e mais.</span></li>
+<li><b>Iniciantes de verdade</b><span>Não precisa de experiência com edição nem com IA.</span></li>
+</ul>
+</div></section>
+
+<section><div class="w">
+<h2>O que você vai <i>aprender</i></h2>
+<ul class="list mod">
+<li><b>Como funciona um vídeo animado</b><span>O que faz esse formato prender a atenção.</span></li>
+<li><b>Ideia e roteiro</b><span>Como escrever falas curtas que seguram o público até o fim.</span></li>
+<li><b>Personagens e cenas com IA</b><span>Prompts prontos para manter o mesmo estilo em todo vídeo.</span></li>
+<li><b>Narração e legendas</b><span>Voz, ritmo e texto na tela.</span></li>
+<li><b>Edição no CapCut</b><span>Juntar tudo e deixar com cara profissional.</span></li>
+<li><b>Postar e crescer</b><span>Como publicar com constância e testar o que funciona.</span></li>
+</ul>
+</div></section>
+
+<section><div class="w">
+<h2>O que você <i>recebe</i></h2>
+<ul class="list">
+<li><b>Aulas curtas e diretas</b><span>Para você aprender e já colocar em prática.</span></li>
+<li><b>Modelos de prompts</b><span>Para gerar personagens e cenas no mesmo estilo.</span></li>
+<li><b>Acesso imediato</b><span>Liberado logo depois da confirmação do pagamento.</span></li>
+</ul>
+</div></section>
+
+<section id="comprar"><div class="w">
+<h2>Comece <i>hoje</i></h2>
+<div class="price">
+<span class="tag">PREÇO PROMOCIONAL</span>
+<div class="v" style="margin-top:14px"><small>R$</small>9</div>
+<p style="margin:10px 0 18px">Pagamento único. Sem mensalidade.</p>
+<a class="btn buy" href="#">Quero meu acesso agora</a>
+<div class="note">Garantia de 7 dias: se não gostar, você pede o dinheiro de volta.</div>
+</div>
+</div></section>
+
+<section><div class="w">
+<h2>Perguntas <i>frequentes</i></h2>
+<details><summary>Preciso saber desenhar?</summary><p>Não. A IA gera as imagens e você aprende a dar as instruções certas.</p></details>
+<details><summary>Preciso aparecer nos vídeos?</summary><p>Não. O formato é todo animado, com narração e texto na tela.</p></details>
+<details><summary>Quais ferramentas eu vou usar?</summary><p>O curso mostra ferramentas de IA para imagem, voz e edição. Algumas têm versão gratuita.</p></details>
+<details><summary>Como recebo o acesso?</summary><p>Logo depois da confirmação do pagamento, você recebe o acesso por e-mail.</p></details>
+<details><summary>Tem garantia?</summary><p>Sim. Você tem 7 dias para pedir o reembolso, direto na plataforma de pagamento.</p></details>
+<details><summary>Vou ficar rico com isso?</summary><p>Não prometemos ganhos. O curso ensina a produzir vídeos. O que você faz com eles, e os resultados, dependem do seu esforço e da sua constância.</p></details>
+</div></section>
+</main>
+<div class="foot w">Este curso não promete ganhos financeiros. Os resultados variam de pessoa para pessoa.</div>
+<div class="bar"><a class="btn buy" href="#">Quero aprender · R$ 9</a></div>
+<div id="toast">O link de compra ainda não foi configurado.</div>
+<script>
+// Cole aqui o link de pagamento da sua plataforma (Kiwify, Eduzz, Hotmart...)
+const LINK_COMPRA="https://pay.kiwify.com.br/nPtOyjF";
+document.querySelectorAll('.buy').forEach(a=>{
+  if(LINK_COMPRA){a.href=LINK_COMPRA;a.target='_blank';a.rel='noopener'}
+  else a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById('toast');t.style.display='block';setTimeout(()=>t.style.display='none',2500)})
+});
+</script>
+</body>
+</html>
+```[cite: 1]
